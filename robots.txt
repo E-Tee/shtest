@@ -1,0 +1,12 @@
+# robots.txt для https://shungite.spb.ru (статическая сборка, site 2_0)
+# Правила для всех поисковых роботов; sitemap лежит в корне сайта.
+
+User-agent: *
+Allow: /
+# Техническая страница ошибок не индексируется (отдаётся с HTTP 404)
+Disallow: /404.html
+# Служебные пути WordPress в статической сборке не используются
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+
+Sitemap: https://shungite.spb.ru/sitemap.xml

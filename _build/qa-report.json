@@ -1,0 +1,811 @@
+{
+ "issues": [],
+ "warnings": [],
+ "pages": [
+  {
+   "url": "/",
+   "file": "index.html",
+   "title": "Кондопожский шунгитный завод: шунгит от производителя",
+   "h1": "Кондопожский шунгитный завод — добыча и переработка шунгита",
+   "h2_count": 6,
+   "href_count": 86,
+   "img_count": 6,
+   "form_count": 1,
+   "faq_count": 5,
+   "ld_types": [
+    "Organization",
+    "LocalBusiness",
+    "WebSite",
+    "WebPage",
+    "ItemList",
+    "FAQPage"
+   ],
+   "bytes": 57910
+  },
+  {
+   "url": "/o-zavode/",
+   "file": "o-zavode/index.html",
+   "title": "О заводе шунгита в Карелии: история с 1972 года",
+   "h1": "Кондопожский шунгитный завод: история и производство",
+   "h2_count": 6,
+   "href_count": 64,
+   "img_count": 1,
+   "form_count": 0,
+   "faq_count": 0,
+   "ld_types": [
+    "BreadcrumbList",
+    "AboutPage",
+    "Organization"
+   ],
+   "bytes": 23994
+  },
+  {
+   "url": "/dobycha-shungita-v-karelii/",
+   "file": "dobycha-shungita-v-karelii/index.html",
+   "title": "Добыча шунгита в Карелии на Нигозерском месторождении",
+   "h1": "Как добывают шунгит на Нигозерском месторождении в Карелии",
+   "h2_count": 6,
+   "href_count": 64,
+   "img_count": 1,
+   "form_count": 0,
+   "faq_count": 0,
+   "ld_types": [
+    "BreadcrumbList",
+    "AboutPage",
+    "Organization"
+   ],
+   "bytes": 22577
+  },
+  {
+   "url": "/dokumenty-i-sertifikaty/",
+   "file": "dokumenty-i-sertifikaty/index.html",
+   "title": "Шунгит качества: документы и сертификаты от завода",
+   "h1": "Документы и сертификаты на продукцию из шунгита",
+   "h2_count": 6,
+   "href_count": 62,
+   "img_count": 0,
+   "form_count": 0,
+   "faq_count": 4,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage",
+    "FAQPage",
+    "Organization"
+   ],
+   "bytes": 23896
+  },
+  {
+   "url": "/shungit-kupit/",
+   "file": "shungit-kupit/index.html",
+   "title": "Шунгит купить от производителя — цены, наличие, доставка",
+   "h1": "Купить шунгит напрямую у Кондопожского завода",
+   "h2_count": 6,
+   "href_count": 84,
+   "img_count": 3,
+   "form_count": 1,
+   "faq_count": 3,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "ItemList",
+    "FAQPage",
+    "Organization"
+   ],
+   "bytes": 48510
+  },
+  {
+   "url": "/shungit-kupit/spb/",
+   "file": "shungit-kupit/spb/index.html",
+   "title": "Шунгит купить в СПб от производителя — склад в Колпино",
+   "h1": "Купить шунгит в Санкт-Петербурге с доставкой",
+   "h2_count": 6,
+   "href_count": 77,
+   "img_count": 1,
+   "form_count": 1,
+   "faq_count": 3,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage",
+    "ItemList",
+    "FAQPage",
+    "Organization"
+   ],
+   "bytes": 39283
+  },
+  {
+   "url": "/shungit-kupit/kareliya/",
+   "file": "shungit-kupit/kareliya/index.html",
+   "title": "Шунгит купить в Карелии от завода — карьер в Кондопоге",
+   "h1": "Купить шунгит в Карелии напрямую с карьера",
+   "h2_count": 6,
+   "href_count": 76,
+   "img_count": 2,
+   "form_count": 1,
+   "faq_count": 3,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage",
+    "ItemList",
+    "FAQPage",
+    "Organization"
+   ],
+   "bytes": 39105
+  },
+  {
+   "url": "/shungit-kupit/moskva/",
+   "file": "shungit-kupit/moskva/index.html",
+   "title": "Шунгит купить в Москве — доставка от завода из Карелии",
+   "h1": "Купить шунгит в Москве с доставкой от завода",
+   "h2_count": 6,
+   "href_count": 75,
+   "img_count": 2,
+   "form_count": 1,
+   "faq_count": 3,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage",
+    "ItemList",
+    "FAQPage",
+    "Organization"
+   ],
+   "bytes": 38884
+  },
+  {
+   "url": "/shungit-ot-proizvoditelya/",
+   "file": "shungit-ot-proizvoditelya/index.html",
+   "title": "Шунгит от производителя — завод из Карелии, опт и розница",
+   "h1": "Шунгит напрямую от Кондопожского завода",
+   "h2_count": 7,
+   "href_count": 73,
+   "img_count": 3,
+   "form_count": 1,
+   "faq_count": 0,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage",
+    "ItemList",
+    "Organization"
+   ],
+   "bytes": 38552
+  },
+  {
+   "url": "/shungit-optom/",
+   "file": "shungit-optom/index.html",
+   "title": "Шунгит оптом от 1 фуры — расчёт стоимости от завода",
+   "h1": "Шунгит оптом от производителя с доставкой по России",
+   "h2_count": 6,
+   "href_count": 77,
+   "img_count": 2,
+   "form_count": 1,
+   "faq_count": 3,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage",
+    "ItemList",
+    "FAQPage",
+    "Organization"
+   ],
+   "bytes": 44013
+  },
+  {
+   "url": "/catalog/",
+   "file": "catalog/index.html",
+   "title": "Шунгит камень купить: каталог продукции завода",
+   "h1": "Каталог продукции из шунгита от производителя",
+   "h2_count": 7,
+   "href_count": 77,
+   "img_count": 3,
+   "form_count": 1,
+   "faq_count": 4,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "ItemList",
+    "Organization"
+   ],
+   "bytes": 44752
+  },
+  {
+   "url": "/catalog/shungitovaya-lapsha/",
+   "file": "catalog/shungitovaya-lapsha/index.html",
+   "title": "Шунгитовая лапша купить от производителя — декор из Карелии",
+   "h1": "Шунгитовая лапша: декоративный материал из Карелии",
+   "h2_count": 6,
+   "href_count": 74,
+   "img_count": 0,
+   "form_count": 1,
+   "faq_count": 3,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "Organization"
+   ],
+   "bytes": 34048
+  },
+  {
+   "url": "/catalog/slanecz-shungita/",
+   "file": "catalog/slanecz-shungita/index.html",
+   "title": "Сланец шунгита купить — цена за м² и размеры от завода",
+   "h1": "Сланец шунгита для облицовки и ландшафта",
+   "h2_count": 6,
+   "href_count": 73,
+   "img_count": 0,
+   "form_count": 1,
+   "faq_count": 3,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "Organization"
+   ],
+   "bytes": 34120
+  },
+  {
+   "url": "/catalog/shungitovaya-bruschatka/",
+   "file": "catalog/shungitovaya-bruschatka/index.html",
+   "title": "Тротуарная плитка шунгит купить — брусчатка от завода",
+   "h1": "Шунгитовая брусчатка (тротуарная плитка) от Кондопожского завода",
+   "h2_count": 6,
+   "href_count": 73,
+   "img_count": 0,
+   "form_count": 1,
+   "faq_count": 3,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "Organization"
+   ],
+   "bytes": 33862
+  },
+  {
+   "url": "/catalog/bulyzhniki-shungita/",
+   "file": "catalog/bulyzhniki-shungita/index.html",
+   "title": "Булыжники шунгита купить — камень от завода с доставкой",
+   "h1": "Булыжники шунгита для ландшафта и декора",
+   "h2_count": 6,
+   "href_count": 73,
+   "img_count": 0,
+   "form_count": 1,
+   "faq_count": 3,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "Organization"
+   ],
+   "bytes": 33963
+  },
+  {
+   "url": "/catalog/glyby-shungita/",
+   "file": "catalog/glyby-shungita/index.html",
+   "title": "Глыбы шунгита купить — валуны для ландшафта от завода",
+   "h1": "Шунгитовые глыбы и валуны для крупных проектов",
+   "h2_count": 6,
+   "href_count": 73,
+   "img_count": 1,
+   "form_count": 1,
+   "faq_count": 3,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "Organization"
+   ],
+   "bytes": 32919
+  },
+  {
+   "url": "/catalog/kamni-dlya-akvariuma/",
+   "file": "catalog/kamni-dlya-akvariuma/index.html",
+   "title": "Шунгит для аквариума купить — камни от производителя",
+   "h1": "Камни из шунгита для аквариума и террариума",
+   "h2_count": 6,
+   "href_count": 73,
+   "img_count": 0,
+   "form_count": 1,
+   "faq_count": 3,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "Organization"
+   ],
+   "bytes": 32981
+  },
+  {
+   "url": "/catalog/kamni-dlya-kolodczev/",
+   "file": "catalog/kamni-dlya-kolodczev/index.html",
+   "title": "Шунгит для колодца купить — камни в мешках 25 кг от завода",
+   "h1": "Камни из шунгита для колодцев и водоподготовки",
+   "h2_count": 6,
+   "href_count": 73,
+   "img_count": 0,
+   "form_count": 1,
+   "faq_count": 3,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "Organization"
+   ],
+   "bytes": 33818
+  },
+  {
+   "url": "/catalog/shungit-dlya-vody/",
+   "file": "catalog/shungit-dlya-vody/index.html",
+   "title": "Шунгит для воды купить — от производителя, опт и розница",
+   "h1": "Шунгит для очистки воды от Кондопожского завода",
+   "h2_count": 6,
+   "href_count": 73,
+   "img_count": 1,
+   "form_count": 1,
+   "faq_count": 0,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "Organization"
+   ],
+   "bytes": 31146
+  },
+  {
+   "url": "/catalog/plitka-iz-shungita/",
+   "file": "catalog/plitka-iz-shungita/index.html",
+   "title": "Плитка из шунгита купить — облицовочная плитка от завода",
+   "h1": "Плитка из шунгита для облицовки и благоустройства",
+   "h2_count": 6,
+   "href_count": 71,
+   "img_count": 0,
+   "form_count": 1,
+   "faq_count": 0,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "Organization"
+   ],
+   "bytes": 30507
+  },
+  {
+   "url": "/catalog/kroshka-shungita/",
+   "file": "catalog/kroshka-shungita/index.html",
+   "title": "Крошка шунгит купить — фракции 0–0,5 и 0,4–0,7 мм от завода",
+   "h1": "Шунгитовая крошка и песок от производителя",
+   "h2_count": 6,
+   "href_count": 74,
+   "img_count": 1,
+   "form_count": 1,
+   "faq_count": 3,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "Organization"
+   ],
+   "bytes": 35409
+  },
+  {
+   "url": "/blog/",
+   "file": "blog/index.html",
+   "title": "Блог о шунгите: свойства, применение и выбор камня",
+   "h1": "Полезные статьи о шунгите от производителя",
+   "h2_count": 6,
+   "href_count": 64,
+   "img_count": 5,
+   "form_count": 0,
+   "faq_count": 0,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "Blog",
+    "ItemList",
+    "Organization"
+   ],
+   "bytes": 24755
+  },
+  {
+   "url": "/blog/shungit-chto-eto/",
+   "file": "blog/shungit-chto-eto/index.html",
+   "title": "Шунгит: что это такое, назначение и применение — блог завода",
+   "h1": "Что такое шунгит: происхождение, состав и сферы применения",
+   "h2_count": 7,
+   "href_count": 75,
+   "img_count": 1,
+   "form_count": 0,
+   "faq_count": 0,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage",
+    "Organization"
+   ],
+   "bytes": 31669
+  },
+  {
+   "url": "/blog/shungit-primenenie/",
+   "file": "blog/shungit-primenenie/index.html",
+   "title": "Шунгит применение: где используют камень и как выбрать",
+   "h1": "Применение шунгита: отрасли, задачи и форматы камня",
+   "h2_count": 7,
+   "href_count": 79,
+   "img_count": 1,
+   "form_count": 0,
+   "faq_count": 0,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage",
+    "Organization"
+   ],
+   "bytes": 32389
+  },
+  {
+   "url": "/blog/svoystva-i-primenenie-shungita/",
+   "file": "blog/svoystva-i-primenenie-shungita/index.html",
+   "title": "Шунгит: свойства и применение камня — гид от производителя",
+   "h1": "Свойства шунгита и его применение: подробный разбор",
+   "h2_count": 7,
+   "href_count": 71,
+   "img_count": 1,
+   "form_count": 0,
+   "faq_count": 4,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage",
+    "FAQPage",
+    "Organization"
+   ],
+   "bytes": 33978
+  },
+  {
+   "url": "/blog/kak-proverit-kachestvo-shungita/",
+   "file": "blog/kak-proverit-kachestvo-shungita/index.html",
+   "title": "Как проверить качество шунгита: критерии и документы",
+   "h1": "Как проверить качество шунгита: инструкция покупателю",
+   "h2_count": 6,
+   "href_count": 69,
+   "img_count": 1,
+   "form_count": 0,
+   "faq_count": 4,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage",
+    "FAQPage",
+    "Organization"
+   ],
+   "bytes": 34695
+  },
+  {
+   "url": "/blog/proizvoditeli-shungita/",
+   "file": "blog/proizvoditeli-shungita/index.html",
+   "title": "Производители шунгита: как выбрать завод и не ошибиться",
+   "h1": "Как выбрать производителя шунгита: чек-лист покупателя",
+   "h2_count": 7,
+   "href_count": 70,
+   "img_count": 1,
+   "form_count": 0,
+   "faq_count": 4,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage",
+    "FAQPage",
+    "Organization"
+   ],
+   "bytes": 34168
+  },
+  {
+   "url": "/dostavka/",
+   "file": "dostavka/index.html",
+   "title": "Доставка шунгита от завода — по России, СПб и Карелии",
+   "h1": "Как получить заказ: доставка шунгита от завода",
+   "h2_count": 6,
+   "href_count": 66,
+   "img_count": 0,
+   "form_count": 1,
+   "faq_count": 5,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage",
+    "FAQPage",
+    "Organization"
+   ],
+   "bytes": 35679
+  },
+  {
+   "url": "/oplata/",
+   "file": "oplata/index.html",
+   "title": "Оплата шунгита: способы и порядок для розницы и опта",
+   "h1": "Как оплатить заказ шунгита у производителя",
+   "h2_count": 6,
+   "href_count": 58,
+   "img_count": 0,
+   "form_count": 0,
+   "faq_count": 4,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage",
+    "FAQPage",
+    "Organization"
+   ],
+   "bytes": 21130
+  },
+  {
+   "url": "/faq/",
+   "file": "faq/index.html",
+   "title": "Шунгит: ответы на частые вопросы о покупке и применении",
+   "h1": "Частые вопросы о шунгите и заказе продукции",
+   "h2_count": 6,
+   "href_count": 61,
+   "img_count": 0,
+   "form_count": 1,
+   "faq_count": 16,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage",
+    "FAQPage",
+    "Organization"
+   ],
+   "bytes": 35606
+  },
+  {
+   "url": "/kontakty/",
+   "file": "kontakty/index.html",
+   "title": "Контакты Кондопожского шунгитного завода — телефон и адрес",
+   "h1": "Связаться с Кондопожским шунгитным заводом",
+   "h2_count": 6,
+   "href_count": 68,
+   "img_count": 0,
+   "form_count": 1,
+   "faq_count": 0,
+   "ld_types": [
+    "BreadcrumbList",
+    "ContactPage",
+    "Organization",
+    "LocalBusiness"
+   ],
+   "bytes": 26040
+  }
+ ],
+ "global": {
+  "root_relative_attrs_remaining": 0,
+  "section_index_nodes": 0,
+  "section_index_raw_occurrences": 0,
+  "section_index_dash_text_nodes": 0,
+  "html_files_count": 32,
+  "html_expected_count": 32,
+  "html_files_extra": [],
+  "html_files_missing": [],
+  "sitemap_count": 31,
+  "sitemap_matches_meta": true,
+  "robots_equals_artifact": true,
+  "redirects_equals_artifact": true,
+  "redirect_rows": 19,
+  "tokens_equals_artifact": true,
+  "theme_css_blocks": 8,
+  "theme_css_equals_artifact": true,
+  "photos_byte_equal": true,
+  "image_files": [
+   "assets/img/og-cover.jpg",
+   "assets/img/photo-block.jpg",
+   "assets/img/photo-gravel.jpg",
+   "assets/img/photo-lake.jpg",
+   "assets/img/photo-plant.jpg",
+   "assets/img/photo-pond.jpg",
+   "assets/img/photo-quarry.jpg",
+   "assets/img/photo-sand.jpg",
+   "assets/img/photo-warehouse.jpg"
+  ],
+  "all_image_like_files": [
+   "assets/img/og-cover.jpg",
+   "assets/img/photo-block.jpg",
+   "assets/img/photo-gravel.jpg",
+   "assets/img/photo-lake.jpg",
+   "assets/img/photo-plant.jpg",
+   "assets/img/photo-pond.jpg",
+   "assets/img/photo-quarry.jpg",
+   "assets/img/photo-sand.jpg",
+   "assets/img/photo-warehouse.jpg"
+  ],
+  "og_cover_exists": true,
+  "og_cover_size": "1200x630",
+  "og_cover_format": "JPEG",
+  "placeholder_refs": [],
+  "css_bytes": 70921,
+  "theme_css_bytes": 51946,
+  "js_bytes": 11605,
+  "total_html_bytes": 1082927,
+  "v2_classes": {
+   "footer_on_dark": 32,
+   "media--accent-rule": 22,
+   "toc--dark": 5,
+   "info-card--accent": 17,
+   "info-card--dark": 17,
+   "contact-tile--accent": 1,
+   "fact--accent": 2,
+   "fact--dark": 2,
+   "fact--deep": 2
+  },
+  "v2_css_block_present": true,
+  "v3_header": {
+   "files": 32,
+   "toggle_attrs_ok": 32,
+   "triple_lines": 32,
+   "no_visible_label": 32,
+   "no_close_button": 32,
+   "drawer_bar_without_button": 32,
+   "toggle_in_actions": 32
+  },
+  "v3_js": {
+   "moves_toggle_to_bar": true,
+   "returns_toggle": true,
+   "sets_close_label": true,
+   "no_old_refs": true
+  },
+  "v3_css_block_present": true,
+  "js_reveal": true,
+  "theme_css_has_reveal": true,
+  "noscript_pages": 32,
+  "faq_pages": 13,
+  "duplicate_faq_question_sets": [],
+  "duplicate_visible_questions": {
+   "Есть ли паспорт качества?": [
+    "/catalog/kroshka-shungita/",
+    "/dokumenty-i-sertifikaty/"
+   ],
+   "Можно ли заказать оптом?": [
+    "/shungit-kupit/",
+    "/shungit-kupit/moskva/"
+   ],
+   "Сколько стоит доставка?": [
+    "/dostavka/",
+    "/shungit-kupit/moskva/"
+   ],
+   "Какая цена указана на сайте?": [
+    "/catalog/bulyzhniki-shungita/",
+    "/catalog/shungitovaya-bruschatka/",
+    "/catalog/shungitovaya-lapsha/",
+    "/catalog/slanecz-shungita/"
+   ],
+   "Какие способы оплаты доступны?": [
+    "/faq/",
+    "/oplata/"
+   ]
+  },
+  "faq_question_count": 89
+ },
+ "http": {
+  "missing_page_status": 404,
+  "urls_checked": 33,
+  "non_200": {},
+  "results": {
+   "https://shungite.spb.ru/": {
+    "status": 200,
+    "bytes": 58300
+   },
+   "https://shungite.spb.ru/o-zavode/": {
+    "status": 200,
+    "bytes": 24180
+   },
+   "https://shungite.spb.ru/dobycha-shungita-v-karelii/": {
+    "status": 200,
+    "bytes": 22747
+   },
+   "https://shungite.spb.ru/dokumenty-i-sertifikaty/": {
+    "status": 200,
+    "bytes": 24034
+   },
+   "https://shungite.spb.ru/shungit-kupit/": {
+    "status": 200,
+    "bytes": 48840
+   },
+   "https://shungite.spb.ru/shungit-kupit/spb/": {
+    "status": 200,
+    "bytes": 39532
+   },
+   "https://shungite.spb.ru/shungit-kupit/kareliya/": {
+    "status": 200,
+    "bytes": 39352
+   },
+   "https://shungite.spb.ru/shungit-kupit/moskva/": {
+    "status": 200,
+    "bytes": 39127
+   },
+   "https://shungite.spb.ru/shungit-ot-proizvoditelya/": {
+    "status": 200,
+    "bytes": 38817
+   },
+   "https://shungite.spb.ru/shungit-optom/": {
+    "status": 200,
+    "bytes": 44305
+   },
+   "https://shungite.spb.ru/catalog/": {
+    "status": 200,
+    "bytes": 45052
+   },
+   "https://shungite.spb.ru/catalog/shungitovaya-lapsha/": {
+    "status": 200,
+    "bytes": 34249
+   },
+   "https://shungite.spb.ru/catalog/slanecz-shungita/": {
+    "status": 200,
+    "bytes": 34321
+   },
+   "https://shungite.spb.ru/catalog/shungitovaya-bruschatka/": {
+    "status": 200,
+    "bytes": 34063
+   },
+   "https://shungite.spb.ru/catalog/bulyzhniki-shungita/": {
+    "status": 200,
+    "bytes": 34164
+   },
+   "https://shungite.spb.ru/catalog/glyby-shungita/": {
+    "status": 200,
+    "bytes": 33105
+   },
+   "https://shungite.spb.ru/catalog/kamni-dlya-akvariuma/": {
+    "status": 200,
+    "bytes": 33167
+   },
+   "https://shungite.spb.ru/catalog/kamni-dlya-kolodczev/": {
+    "status": 200,
+    "bytes": 34019
+   },
+   "https://shungite.spb.ru/catalog/shungit-dlya-vody/": {
+    "status": 200,
+    "bytes": 31325
+   },
+   "https://shungite.spb.ru/catalog/plitka-iz-shungita/": {
+    "status": 200,
+    "bytes": 30686
+   },
+   "https://shungite.spb.ru/catalog/kroshka-shungita/": {
+    "status": 200,
+    "bytes": 35610
+   },
+   "https://shungite.spb.ru/blog/": {
+    "status": 200,
+    "bytes": 24922
+   },
+   "https://shungite.spb.ru/blog/shungit-chto-eto/": {
+    "status": 200,
+    "bytes": 31798
+   },
+   "https://shungite.spb.ru/blog/shungit-primenenie/": {
+    "status": 200,
+    "bytes": 32518
+   },
+   "https://shungite.spb.ru/blog/svoystva-i-primenenie-shungita/": {
+    "status": 200,
+    "bytes": 34107
+   },
+   "https://shungite.spb.ru/blog/kak-proverit-kachestvo-shungita/": {
+    "status": 200,
+    "bytes": 34824
+   },
+   "https://shungite.spb.ru/blog/proizvoditeli-shungita/": {
+    "status": 200,
+    "bytes": 34297
+   },
+   "https://shungite.spb.ru/dostavka/": {
+    "status": 200,
+    "bytes": 35876
+   },
+   "https://shungite.spb.ru/oplata/": {
+    "status": 200,
+    "bytes": 21260
+   },
+   "https://shungite.spb.ru/faq/": {
+    "status": 200,
+    "bytes": 35766
+   },
+   "https://shungite.spb.ru/kontakty/": {
+    "status": 200,
+    "bytes": 26233
+   },
+   "https://shungite.spb.ru/o-zavode/#proizvodstvo": {
+    "status": 200,
+    "bytes": 24180
+   },
+   "https://shungite.spb.ru/404.html": {
+    "status": 200,
+    "bytes": 12331
+   }
+  }
+ },
+ "summary": {
+  "pages_checked": 31,
+  "html_files_checked": 32,
+  "issues": 0,
+  "warnings": 0,
+  "status": "PASS"
+ }
+}

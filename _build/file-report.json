@@ -1,0 +1,1792 @@
+{
+  "file_urls": {
+    "404": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/404.html",
+    "root": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/index.html",
+    "category": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/catalog/shungitovaya-bruschatka/index.html",
+    "article": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/blog/kak-proverit-kachestvo-shungita/index.html"
+  },
+  "pages": [
+    {
+      "label": "root",
+      "file": "index.html",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/index.html",
+      "title": "Кондопожский шунгитный завод: шунгит от производителя",
+      "h1": "Кондопожский шунгитный завод — добыча и переработка шунгита",
+      "computed": {
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "bodyFont": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+        "bodyFontSize": "16px",
+        "bodyLineHeight": "25.6px",
+        "header": {
+          "display": "block",
+          "position": "sticky",
+          "backgroundColor": "rgba(13, 14, 15, 0.9)",
+          "color": "rgb(236, 234, 228)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "borderRadius": "0px",
+          "borderBottom": "1px solid rgb(58, 63, 68)",
+          "backdropFilter": "blur(18px) saturate(1.25)"
+        },
+        "headerInnerHeight": "25.6px",
+        "primaryBtn": {
+          "display": "flex",
+          "position": "static",
+          "backgroundColor": "rgb(227, 168, 87)",
+          "color": "rgb(13, 14, 15)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "19.2px",
+          "borderRadius": "2px",
+          "borderBottom": "1px solid rgb(227, 168, 87)",
+          "backdropFilter": "none"
+        },
+        "sectionTitle": {
+          "fontSize": "48px",
+          "fontWeight": "800",
+          "color": "rgb(236, 234, 228)"
+        },
+        "card": {
+          "borderRadius": "2px",
+          "backgroundColor": "rgb(22, 24, 26)",
+          "borderBottom": "1px solid rgb(44, 48, 52)"
+        },
+        "footerBg": "rgb(13, 14, 15)",
+        "addrBg": "rgba(0, 0, 0, 0)",
+        "accentRuleBorder": "1px solid rgb(44, 48, 52)",
+        "tocDarkBg": null,
+        "micro": {
+          "fontFamily": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, \"Liberation Mono\", monospace",
+          "fontSize": "12px"
+        }
+      },
+      "sheets": [
+        {
+          "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css",
+          "rules": "blocked:SecurityError"
+        }
+      ],
+      "localSheets": [
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css"
+      ],
+      "stylesheetLinks": [
+        "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+        "assets/css/design-tokens.css",
+        "assets/css/site.css",
+        "assets/css/theme-a.css"
+      ],
+      "localStylesheetLinks": [
+        "assets/css/design-tokens.css",
+        "assets/css/site.css",
+        "assets/css/theme-a.css"
+      ],
+      "scriptSrcs": [
+        "assets/js/site.js"
+      ],
+      "linksCount": 86,
+      "images": {
+        "total": 6,
+        "loaded": 6,
+        "broken": [],
+        "sample": [
+          {
+            "src": "assets/img/photo-block.jpg",
+            "cur": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/img/photo-block.jpg",
+            "ok": true,
+            "nw": 1888,
+            "nh": 1248,
+            "loading": "auto"
+          },
+          {
+            "src": "assets/img/photo-plant.jpg",
+            "cur": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/img/photo-plant.jpg",
+            "ok": true,
+            "nw": 2048,
+            "nh": 1152,
+            "loading": "eager"
+          }
+        ]
+      },
+      "missingLinks": [],
+      "missingAnchors": [],
+      "css": {
+        "bodyBgOk": true,
+        "bodyColorOk": true,
+        "notDefaultWhite": true,
+        "headerSticky": true,
+        "headerBgOk": true,
+        "headerBorderOk": true,
+        "headerLightTextOk": true,
+        "headerBackdropOk": true,
+        "footerDarkOk": true,
+        "mediaRuleNeutralOk": true,
+        "tocDarkOk": null,
+        "primaryBtnAccentOk": true,
+        "sectionTitleStyled": true,
+        "threeCssSheets": true,
+        "stylesheetLinksRelative": true,
+        "scriptRelative": true,
+        "noRootAttrsInDom": true,
+        "imagesLoaded": true,
+        "imagesTotal": 6,
+        "noMissingLinks": true,
+        "noMissingAnchors": true,
+        "noPageHorizontalOverflow": true
+      },
+      "badRoot": [],
+      "networkFailuresLocal": [],
+      "consoleEntries": [],
+      "runtimeExceptions": []
+    },
+    {
+      "label": "catalog (после клика по «Каталог»)",
+      "file": "catalog/index.html",
+      "via": "click from index.html",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/catalog/index.html",
+      "title": "Шунгит камень купить: каталог продукции завода",
+      "h1": "Каталог продукции из шунгита от производителя",
+      "computed": {
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "bodyFont": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+        "bodyFontSize": "16px",
+        "bodyLineHeight": "25.6px",
+        "header": {
+          "display": "block",
+          "position": "sticky",
+          "backgroundColor": "rgba(13, 14, 15, 0.9)",
+          "color": "rgb(236, 234, 228)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "borderRadius": "0px",
+          "borderBottom": "1px solid rgb(58, 63, 68)",
+          "backdropFilter": "blur(18px) saturate(1.25)"
+        },
+        "headerInnerHeight": "25.6px",
+        "primaryBtn": {
+          "display": "flex",
+          "position": "static",
+          "backgroundColor": "rgb(227, 168, 87)",
+          "color": "rgb(13, 14, 15)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "19.2px",
+          "borderRadius": "2px",
+          "borderBottom": "1px solid rgb(227, 168, 87)",
+          "backdropFilter": "none"
+        },
+        "sectionTitle": {
+          "fontSize": "48px",
+          "fontWeight": "800",
+          "color": "rgb(236, 234, 228)"
+        },
+        "card": {
+          "borderRadius": "2px",
+          "backgroundColor": "rgb(22, 24, 26)",
+          "borderBottom": "1px solid rgb(44, 48, 52)"
+        },
+        "footerBg": "rgb(13, 14, 15)",
+        "addrBg": "rgba(0, 0, 0, 0)",
+        "accentRuleBorder": null,
+        "tocDarkBg": null,
+        "micro": {
+          "fontFamily": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, \"Liberation Mono\", monospace",
+          "fontSize": "12px"
+        }
+      },
+      "sheets": [
+        {
+          "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css",
+          "rules": "blocked:SecurityError"
+        }
+      ],
+      "localSheets": [
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css"
+      ],
+      "stylesheetLinks": [
+        "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+        "../assets/css/design-tokens.css",
+        "../assets/css/site.css",
+        "../assets/css/theme-a.css"
+      ],
+      "localStylesheetLinks": [
+        "../assets/css/design-tokens.css",
+        "../assets/css/site.css",
+        "../assets/css/theme-a.css"
+      ],
+      "scriptSrcs": [
+        "../assets/js/site.js"
+      ],
+      "linksCount": 77,
+      "images": {
+        "total": 3,
+        "loaded": 3,
+        "broken": [],
+        "sample": [
+          {
+            "src": "../assets/img/photo-block.jpg",
+            "cur": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/img/photo-block.jpg",
+            "ok": true,
+            "nw": 1888,
+            "nh": 1248,
+            "loading": "eager"
+          },
+          {
+            "src": "../assets/img/photo-lake.jpg",
+            "cur": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/img/photo-lake.jpg",
+            "ok": true,
+            "nw": 2048,
+            "nh": 1152,
+            "loading": "eager"
+          }
+        ]
+      },
+      "missingLinks": [],
+      "missingAnchors": [],
+      "css": {
+        "bodyBgOk": true,
+        "bodyColorOk": true,
+        "notDefaultWhite": true,
+        "headerSticky": true,
+        "headerBgOk": true,
+        "headerBorderOk": true,
+        "headerLightTextOk": true,
+        "headerBackdropOk": true,
+        "footerDarkOk": true,
+        "mediaRuleNeutralOk": null,
+        "tocDarkOk": null,
+        "primaryBtnAccentOk": true,
+        "sectionTitleStyled": true,
+        "threeCssSheets": true,
+        "stylesheetLinksRelative": true,
+        "scriptRelative": true,
+        "noRootAttrsInDom": true,
+        "imagesLoaded": true,
+        "imagesTotal": 3,
+        "noMissingLinks": true,
+        "noMissingAnchors": true,
+        "noPageHorizontalOverflow": true
+      },
+      "badRoot": [],
+      "networkFailuresLocal": [],
+      "consoleEntries": [],
+      "runtimeExceptions": []
+    },
+    {
+      "label": "category (после клика по карточке)",
+      "file": "catalog/shungitovaya-lapsha/index.html",
+      "via": "click from catalog/index.html",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/catalog/shungitovaya-lapsha/index.html",
+      "title": "Шунгитовая лапша купить от производителя — декор из Карелии",
+      "h1": "Шунгитовая лапша: декоративный материал из Карелии",
+      "computed": {
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "bodyFont": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+        "bodyFontSize": "16px",
+        "bodyLineHeight": "25.6px",
+        "header": {
+          "display": "block",
+          "position": "sticky",
+          "backgroundColor": "rgba(13, 14, 15, 0.9)",
+          "color": "rgb(236, 234, 228)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "borderRadius": "0px",
+          "borderBottom": "1px solid rgb(58, 63, 68)",
+          "backdropFilter": "blur(18px) saturate(1.25)"
+        },
+        "headerInnerHeight": "25.6px",
+        "primaryBtn": {
+          "display": "flex",
+          "position": "static",
+          "backgroundColor": "rgb(227, 168, 87)",
+          "color": "rgb(13, 14, 15)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "19.2px",
+          "borderRadius": "2px",
+          "borderBottom": "1px solid rgb(227, 168, 87)",
+          "backdropFilter": "none"
+        },
+        "sectionTitle": {
+          "fontSize": "32px",
+          "fontWeight": "800",
+          "color": "rgb(236, 234, 228)"
+        },
+        "card": null,
+        "footerBg": "rgb(13, 14, 15)",
+        "addrBg": "rgba(0, 0, 0, 0)",
+        "accentRuleBorder": "1px solid rgb(44, 48, 52)",
+        "tocDarkBg": null,
+        "micro": {
+          "fontFamily": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, \"Liberation Mono\", monospace",
+          "fontSize": "12px"
+        }
+      },
+      "sheets": [
+        {
+          "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css",
+          "rules": "blocked:SecurityError"
+        }
+      ],
+      "localSheets": [
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css"
+      ],
+      "stylesheetLinks": [
+        "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+        "../../assets/css/design-tokens.css",
+        "../../assets/css/site.css",
+        "../../assets/css/theme-a.css"
+      ],
+      "localStylesheetLinks": [
+        "../../assets/css/design-tokens.css",
+        "../../assets/css/site.css",
+        "../../assets/css/theme-a.css"
+      ],
+      "scriptSrcs": [
+        "../../assets/js/site.js"
+      ],
+      "linksCount": 74,
+      "images": {
+        "total": 0,
+        "loaded": 0,
+        "broken": [],
+        "sample": []
+      },
+      "missingLinks": [],
+      "missingAnchors": [],
+      "css": {
+        "bodyBgOk": true,
+        "bodyColorOk": true,
+        "notDefaultWhite": true,
+        "headerSticky": true,
+        "headerBgOk": true,
+        "headerBorderOk": true,
+        "headerLightTextOk": true,
+        "headerBackdropOk": true,
+        "footerDarkOk": true,
+        "mediaRuleNeutralOk": true,
+        "tocDarkOk": null,
+        "primaryBtnAccentOk": true,
+        "sectionTitleStyled": true,
+        "threeCssSheets": true,
+        "stylesheetLinksRelative": true,
+        "scriptRelative": true,
+        "noRootAttrsInDom": true,
+        "imagesLoaded": true,
+        "imagesTotal": 0,
+        "noMissingLinks": true,
+        "noMissingAnchors": true,
+        "noPageHorizontalOverflow": true
+      },
+      "badRoot": [],
+      "networkFailuresLocal": [],
+      "consoleEntries": [],
+      "runtimeExceptions": []
+    },
+    {
+      "label": "about (после клика по «О заводе»)",
+      "file": "o-zavode/index.html",
+      "via": "click from category page",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/o-zavode/index.html",
+      "title": "О заводе шунгита в Карелии: история с 1972 года",
+      "h1": "Кондопожский шунгитный завод: история и производство",
+      "computed": {
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "bodyFont": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+        "bodyFontSize": "16px",
+        "bodyLineHeight": "25.6px",
+        "header": {
+          "display": "block",
+          "position": "sticky",
+          "backgroundColor": "rgba(13, 14, 15, 0.9)",
+          "color": "rgb(236, 234, 228)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "borderRadius": "0px",
+          "borderBottom": "1px solid rgb(58, 63, 68)",
+          "backdropFilter": "blur(18px) saturate(1.25)"
+        },
+        "headerInnerHeight": "25.6px",
+        "primaryBtn": {
+          "display": "flex",
+          "position": "static",
+          "backgroundColor": "rgb(227, 168, 87)",
+          "color": "rgb(13, 14, 15)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "19.2px",
+          "borderRadius": "2px",
+          "borderBottom": "1px solid rgb(227, 168, 87)",
+          "backdropFilter": "none"
+        },
+        "sectionTitle": {
+          "fontSize": "32px",
+          "fontWeight": "800",
+          "color": "rgb(236, 234, 228)"
+        },
+        "card": null,
+        "footerBg": "rgb(13, 14, 15)",
+        "addrBg": "rgba(0, 0, 0, 0)",
+        "accentRuleBorder": "1px solid rgb(44, 48, 52)",
+        "tocDarkBg": null,
+        "micro": {
+          "fontFamily": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, \"Liberation Mono\", monospace",
+          "fontSize": "12px"
+        }
+      },
+      "sheets": [
+        {
+          "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css",
+          "rules": "blocked:SecurityError"
+        }
+      ],
+      "localSheets": [
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css"
+      ],
+      "stylesheetLinks": [
+        "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+        "../assets/css/design-tokens.css",
+        "../assets/css/site.css",
+        "../assets/css/theme-a.css"
+      ],
+      "localStylesheetLinks": [
+        "../assets/css/design-tokens.css",
+        "../assets/css/site.css",
+        "../assets/css/theme-a.css"
+      ],
+      "scriptSrcs": [
+        "../assets/js/site.js"
+      ],
+      "linksCount": 64,
+      "images": {
+        "total": 1,
+        "loaded": 1,
+        "broken": [],
+        "sample": [
+          {
+            "src": "../assets/img/photo-plant.jpg",
+            "cur": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/img/photo-plant.jpg",
+            "ok": true,
+            "nw": 2048,
+            "nh": 1152,
+            "loading": "eager"
+          }
+        ]
+      },
+      "missingLinks": [],
+      "missingAnchors": [],
+      "css": {
+        "bodyBgOk": true,
+        "bodyColorOk": true,
+        "notDefaultWhite": true,
+        "headerSticky": true,
+        "headerBgOk": true,
+        "headerBorderOk": true,
+        "headerLightTextOk": true,
+        "headerBackdropOk": true,
+        "footerDarkOk": true,
+        "mediaRuleNeutralOk": true,
+        "tocDarkOk": null,
+        "primaryBtnAccentOk": true,
+        "sectionTitleStyled": true,
+        "threeCssSheets": true,
+        "stylesheetLinksRelative": true,
+        "scriptRelative": true,
+        "noRootAttrsInDom": true,
+        "imagesLoaded": true,
+        "imagesTotal": 1,
+        "noMissingLinks": true,
+        "noMissingAnchors": true,
+        "noPageHorizontalOverflow": true
+      },
+      "badRoot": [],
+      "networkFailuresLocal": [],
+      "consoleEntries": [],
+      "runtimeExceptions": []
+    },
+    {
+      "label": "category-bruschatka (прямое открытие)",
+      "file": "catalog/shungitovaya-bruschatka/index.html",
+      "via": "direct file://",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/catalog/shungitovaya-bruschatka/index.html",
+      "title": "Тротуарная плитка шунгит купить — брусчатка от завода",
+      "h1": "Шунгитовая брусчатка (тротуарная плитка) от Кондопожского завода",
+      "computed": {
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "bodyFont": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+        "bodyFontSize": "16px",
+        "bodyLineHeight": "25.6px",
+        "header": {
+          "display": "block",
+          "position": "sticky",
+          "backgroundColor": "rgba(13, 14, 15, 0.9)",
+          "color": "rgb(236, 234, 228)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "borderRadius": "0px",
+          "borderBottom": "1px solid rgb(58, 63, 68)",
+          "backdropFilter": "blur(18px) saturate(1.25)"
+        },
+        "headerInnerHeight": "25.6px",
+        "primaryBtn": {
+          "display": "flex",
+          "position": "static",
+          "backgroundColor": "rgb(227, 168, 87)",
+          "color": "rgb(13, 14, 15)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "19.2px",
+          "borderRadius": "2px",
+          "borderBottom": "1px solid rgb(227, 168, 87)",
+          "backdropFilter": "none"
+        },
+        "sectionTitle": {
+          "fontSize": "32px",
+          "fontWeight": "800",
+          "color": "rgb(236, 234, 228)"
+        },
+        "card": null,
+        "footerBg": "rgb(13, 14, 15)",
+        "addrBg": "rgba(0, 0, 0, 0)",
+        "accentRuleBorder": "1px solid rgb(44, 48, 52)",
+        "tocDarkBg": null,
+        "micro": {
+          "fontFamily": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, \"Liberation Mono\", monospace",
+          "fontSize": "12px"
+        }
+      },
+      "sheets": [
+        {
+          "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css",
+          "rules": "blocked:SecurityError"
+        }
+      ],
+      "localSheets": [
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css"
+      ],
+      "stylesheetLinks": [
+        "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+        "../../assets/css/design-tokens.css",
+        "../../assets/css/site.css",
+        "../../assets/css/theme-a.css"
+      ],
+      "localStylesheetLinks": [
+        "../../assets/css/design-tokens.css",
+        "../../assets/css/site.css",
+        "../../assets/css/theme-a.css"
+      ],
+      "scriptSrcs": [
+        "../../assets/js/site.js"
+      ],
+      "linksCount": 73,
+      "images": {
+        "total": 0,
+        "loaded": 0,
+        "broken": [],
+        "sample": []
+      },
+      "missingLinks": [],
+      "missingAnchors": [],
+      "css": {
+        "bodyBgOk": true,
+        "bodyColorOk": true,
+        "notDefaultWhite": true,
+        "headerSticky": true,
+        "headerBgOk": true,
+        "headerBorderOk": true,
+        "headerLightTextOk": true,
+        "headerBackdropOk": true,
+        "footerDarkOk": true,
+        "mediaRuleNeutralOk": true,
+        "tocDarkOk": null,
+        "primaryBtnAccentOk": true,
+        "sectionTitleStyled": true,
+        "threeCssSheets": true,
+        "stylesheetLinksRelative": true,
+        "scriptRelative": true,
+        "noRootAttrsInDom": true,
+        "imagesLoaded": true,
+        "imagesTotal": 0,
+        "noMissingLinks": true,
+        "noMissingAnchors": true,
+        "noPageHorizontalOverflow": true
+      },
+      "badRoot": [],
+      "networkFailuresLocal": [],
+      "consoleEntries": [],
+      "runtimeExceptions": []
+    },
+    {
+      "label": "article-kachestvo (прямое открытие)",
+      "file": "blog/kak-proverit-kachestvo-shungita/index.html",
+      "via": "direct file://",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/blog/kak-proverit-kachestvo-shungita/index.html",
+      "title": "Как проверить качество шунгита: критерии и документы",
+      "h1": "Как проверить качество шунгита: инструкция покупателю",
+      "computed": {
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "bodyFont": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+        "bodyFontSize": "16px",
+        "bodyLineHeight": "25.6px",
+        "header": {
+          "display": "block",
+          "position": "sticky",
+          "backgroundColor": "rgba(13, 14, 15, 0.9)",
+          "color": "rgb(236, 234, 228)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "borderRadius": "0px",
+          "borderBottom": "1px solid rgb(58, 63, 68)",
+          "backdropFilter": "blur(18px) saturate(1.25)"
+        },
+        "headerInnerHeight": "25.6px",
+        "primaryBtn": {
+          "display": "flex",
+          "position": "static",
+          "backgroundColor": "rgb(227, 168, 87)",
+          "color": "rgb(13, 14, 15)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "19.2px",
+          "borderRadius": "2px",
+          "borderBottom": "1px solid rgb(227, 168, 87)",
+          "backdropFilter": "none"
+        },
+        "sectionTitle": null,
+        "card": null,
+        "footerBg": "rgb(13, 14, 15)",
+        "addrBg": "rgba(0, 0, 0, 0)",
+        "accentRuleBorder": "1px solid rgb(44, 48, 52)",
+        "tocDarkBg": "rgb(17, 19, 21)",
+        "micro": {
+          "fontFamily": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, \"Liberation Mono\", monospace",
+          "fontSize": "12px"
+        }
+      },
+      "sheets": [
+        {
+          "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css",
+          "rules": "blocked:SecurityError"
+        }
+      ],
+      "localSheets": [
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css"
+      ],
+      "stylesheetLinks": [
+        "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+        "../../assets/css/design-tokens.css",
+        "../../assets/css/site.css",
+        "../../assets/css/theme-a.css"
+      ],
+      "localStylesheetLinks": [
+        "../../assets/css/design-tokens.css",
+        "../../assets/css/site.css",
+        "../../assets/css/theme-a.css"
+      ],
+      "scriptSrcs": [
+        "../../assets/js/site.js"
+      ],
+      "linksCount": 69,
+      "images": {
+        "total": 1,
+        "loaded": 1,
+        "broken": [],
+        "sample": [
+          {
+            "src": "../../assets/img/photo-sand.jpg",
+            "cur": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/img/photo-sand.jpg",
+            "ok": true,
+            "nw": 1888,
+            "nh": 1248,
+            "loading": "eager"
+          }
+        ]
+      },
+      "missingLinks": [],
+      "missingAnchors": [],
+      "css": {
+        "bodyBgOk": true,
+        "bodyColorOk": true,
+        "notDefaultWhite": true,
+        "headerSticky": true,
+        "headerBgOk": true,
+        "headerBorderOk": true,
+        "headerLightTextOk": true,
+        "headerBackdropOk": true,
+        "footerDarkOk": true,
+        "mediaRuleNeutralOk": true,
+        "tocDarkOk": true,
+        "primaryBtnAccentOk": true,
+        "sectionTitleStyled": null,
+        "threeCssSheets": true,
+        "stylesheetLinksRelative": true,
+        "scriptRelative": true,
+        "noRootAttrsInDom": true,
+        "imagesLoaded": true,
+        "imagesTotal": 1,
+        "noMissingLinks": true,
+        "noMissingAnchors": true,
+        "noPageHorizontalOverflow": true
+      },
+      "badRoot": [],
+      "networkFailuresLocal": [],
+      "consoleEntries": [],
+      "runtimeExceptions": []
+    },
+    {
+      "label": "faq (прямое открытие)",
+      "file": "faq/index.html",
+      "via": "direct file://",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/faq/index.html",
+      "title": "Шунгит: ответы на частые вопросы о покупке и применении",
+      "h1": "Частые вопросы о шунгите и заказе продукции",
+      "computed": {
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "bodyFont": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+        "bodyFontSize": "16px",
+        "bodyLineHeight": "25.6px",
+        "header": {
+          "display": "block",
+          "position": "sticky",
+          "backgroundColor": "rgba(13, 14, 15, 0.9)",
+          "color": "rgb(236, 234, 228)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "borderRadius": "0px",
+          "borderBottom": "1px solid rgb(58, 63, 68)",
+          "backdropFilter": "blur(18px) saturate(1.25)"
+        },
+        "headerInnerHeight": "25.6px",
+        "primaryBtn": {
+          "display": "flex",
+          "position": "static",
+          "backgroundColor": "rgb(227, 168, 87)",
+          "color": "rgb(13, 14, 15)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "19.2px",
+          "borderRadius": "2px",
+          "borderBottom": "1px solid rgb(227, 168, 87)",
+          "backdropFilter": "none"
+        },
+        "sectionTitle": {
+          "fontSize": "32px",
+          "fontWeight": "800",
+          "color": "rgb(236, 234, 228)"
+        },
+        "card": null,
+        "footerBg": "rgb(13, 14, 15)",
+        "addrBg": "rgba(0, 0, 0, 0)",
+        "accentRuleBorder": null,
+        "tocDarkBg": null,
+        "micro": {
+          "fontFamily": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, \"Liberation Mono\", monospace",
+          "fontSize": "12px"
+        }
+      },
+      "sheets": [
+        {
+          "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css",
+          "rules": "blocked:SecurityError"
+        }
+      ],
+      "localSheets": [
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css"
+      ],
+      "stylesheetLinks": [
+        "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+        "../assets/css/design-tokens.css",
+        "../assets/css/site.css",
+        "../assets/css/theme-a.css"
+      ],
+      "localStylesheetLinks": [
+        "../assets/css/design-tokens.css",
+        "../assets/css/site.css",
+        "../assets/css/theme-a.css"
+      ],
+      "scriptSrcs": [
+        "../assets/js/site.js"
+      ],
+      "linksCount": 61,
+      "images": {
+        "total": 0,
+        "loaded": 0,
+        "broken": [],
+        "sample": []
+      },
+      "missingLinks": [],
+      "missingAnchors": [],
+      "css": {
+        "bodyBgOk": true,
+        "bodyColorOk": true,
+        "notDefaultWhite": true,
+        "headerSticky": true,
+        "headerBgOk": true,
+        "headerBorderOk": true,
+        "headerLightTextOk": true,
+        "headerBackdropOk": true,
+        "footerDarkOk": true,
+        "mediaRuleNeutralOk": null,
+        "tocDarkOk": null,
+        "primaryBtnAccentOk": true,
+        "sectionTitleStyled": true,
+        "threeCssSheets": true,
+        "stylesheetLinksRelative": true,
+        "scriptRelative": true,
+        "noRootAttrsInDom": true,
+        "imagesLoaded": true,
+        "imagesTotal": 0,
+        "noMissingLinks": true,
+        "noMissingAnchors": true,
+        "noPageHorizontalOverflow": true
+      },
+      "badRoot": [],
+      "networkFailuresLocal": [],
+      "consoleEntries": [],
+      "runtimeExceptions": []
+    },
+    {
+      "label": "kontakty (прямое открытие)",
+      "file": "kontakty/index.html",
+      "via": "direct file://",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/kontakty/index.html",
+      "title": "Контакты Кондопожского шунгитного завода — телефон и адрес",
+      "h1": "Связаться с Кондопожским шунгитным заводом",
+      "computed": {
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "bodyFont": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+        "bodyFontSize": "16px",
+        "bodyLineHeight": "25.6px",
+        "header": {
+          "display": "block",
+          "position": "sticky",
+          "backgroundColor": "rgba(13, 14, 15, 0.9)",
+          "color": "rgb(236, 234, 228)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "borderRadius": "0px",
+          "borderBottom": "1px solid rgb(58, 63, 68)",
+          "backdropFilter": "blur(18px) saturate(1.25)"
+        },
+        "headerInnerHeight": "25.6px",
+        "primaryBtn": {
+          "display": "flex",
+          "position": "static",
+          "backgroundColor": "rgb(227, 168, 87)",
+          "color": "rgb(13, 14, 15)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "19.2px",
+          "borderRadius": "2px",
+          "borderBottom": "1px solid rgb(227, 168, 87)",
+          "backdropFilter": "none"
+        },
+        "sectionTitle": {
+          "fontSize": "32px",
+          "fontWeight": "800",
+          "color": "rgb(236, 234, 228)"
+        },
+        "card": null,
+        "footerBg": "rgb(13, 14, 15)",
+        "addrBg": "rgba(0, 0, 0, 0)",
+        "accentRuleBorder": null,
+        "tocDarkBg": null,
+        "micro": {
+          "fontFamily": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, \"Liberation Mono\", monospace",
+          "fontSize": "12px"
+        }
+      },
+      "sheets": [
+        {
+          "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css",
+          "rules": "blocked:SecurityError"
+        }
+      ],
+      "localSheets": [
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css"
+      ],
+      "stylesheetLinks": [
+        "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+        "../assets/css/design-tokens.css",
+        "../assets/css/site.css",
+        "../assets/css/theme-a.css"
+      ],
+      "localStylesheetLinks": [
+        "../assets/css/design-tokens.css",
+        "../assets/css/site.css",
+        "../assets/css/theme-a.css"
+      ],
+      "scriptSrcs": [
+        "../assets/js/site.js"
+      ],
+      "linksCount": 68,
+      "images": {
+        "total": 0,
+        "loaded": 0,
+        "broken": [],
+        "sample": []
+      },
+      "missingLinks": [],
+      "missingAnchors": [],
+      "css": {
+        "bodyBgOk": true,
+        "bodyColorOk": true,
+        "notDefaultWhite": true,
+        "headerSticky": true,
+        "headerBgOk": true,
+        "headerBorderOk": true,
+        "headerLightTextOk": true,
+        "headerBackdropOk": true,
+        "footerDarkOk": true,
+        "mediaRuleNeutralOk": null,
+        "tocDarkOk": null,
+        "primaryBtnAccentOk": true,
+        "sectionTitleStyled": true,
+        "threeCssSheets": true,
+        "stylesheetLinksRelative": true,
+        "scriptRelative": true,
+        "noRootAttrsInDom": true,
+        "imagesLoaded": true,
+        "imagesTotal": 0,
+        "noMissingLinks": true,
+        "noMissingAnchors": true,
+        "noPageHorizontalOverflow": true
+      },
+      "badRoot": [],
+      "networkFailuresLocal": [],
+      "consoleEntries": [],
+      "runtimeExceptions": []
+    },
+    {
+      "label": "404 (прямое открытие)",
+      "file": "404.html",
+      "via": "direct file://",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/404.html",
+      "title": "Страница не найдена — Кондопожский шунгитный завод",
+      "h1": "Страница не найдена",
+      "computed": {
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "bodyFont": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+        "bodyFontSize": "16px",
+        "bodyLineHeight": "25.6px",
+        "header": {
+          "display": "block",
+          "position": "sticky",
+          "backgroundColor": "rgba(13, 14, 15, 0.9)",
+          "color": "rgb(236, 234, 228)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "borderRadius": "0px",
+          "borderBottom": "1px solid rgb(58, 63, 68)",
+          "backdropFilter": "blur(18px) saturate(1.25)"
+        },
+        "headerInnerHeight": "25.6px",
+        "primaryBtn": {
+          "display": "flex",
+          "position": "static",
+          "backgroundColor": "rgb(227, 168, 87)",
+          "color": "rgb(13, 14, 15)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "19.2px",
+          "borderRadius": "2px",
+          "borderBottom": "1px solid rgb(227, 168, 87)",
+          "backdropFilter": "none"
+        },
+        "sectionTitle": null,
+        "card": null,
+        "footerBg": "rgb(13, 14, 15)",
+        "addrBg": "rgba(0, 0, 0, 0)",
+        "accentRuleBorder": null,
+        "tocDarkBg": null,
+        "micro": {
+          "fontFamily": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, \"Liberation Mono\", monospace",
+          "fontSize": "12px"
+        }
+      },
+      "sheets": [
+        {
+          "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css",
+          "rules": "blocked:SecurityError"
+        }
+      ],
+      "localSheets": [
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css"
+      ],
+      "stylesheetLinks": [
+        "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+        "assets/css/design-tokens.css",
+        "assets/css/site.css",
+        "assets/css/theme-a.css"
+      ],
+      "localStylesheetLinks": [
+        "assets/css/design-tokens.css",
+        "assets/css/site.css",
+        "assets/css/theme-a.css"
+      ],
+      "scriptSrcs": [
+        "assets/js/site.js"
+      ],
+      "linksCount": 58,
+      "images": {
+        "total": 0,
+        "loaded": 0,
+        "broken": [],
+        "sample": []
+      },
+      "missingLinks": [],
+      "missingAnchors": [],
+      "css": {
+        "bodyBgOk": true,
+        "bodyColorOk": true,
+        "notDefaultWhite": true,
+        "headerSticky": true,
+        "headerBgOk": true,
+        "headerBorderOk": true,
+        "headerLightTextOk": true,
+        "headerBackdropOk": true,
+        "footerDarkOk": true,
+        "mediaRuleNeutralOk": null,
+        "tocDarkOk": null,
+        "primaryBtnAccentOk": true,
+        "sectionTitleStyled": null,
+        "threeCssSheets": true,
+        "stylesheetLinksRelative": true,
+        "scriptRelative": true,
+        "noRootAttrsInDom": true,
+        "imagesLoaded": true,
+        "imagesTotal": 0,
+        "noMissingLinks": true,
+        "noMissingAnchors": true,
+        "noPageHorizontalOverflow": true
+      },
+      "badRoot": [],
+      "networkFailuresLocal": [],
+      "consoleEntries": [],
+      "runtimeExceptions": []
+    },
+    {
+      "label": "blog (после клика по крошке)",
+      "file": "blog/index.html",
+      "via": "click breadcrumb from article",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/blog/index.html",
+      "title": "Блог о шунгите: свойства, применение и выбор камня",
+      "h1": "Полезные статьи о шунгите от производителя",
+      "computed": {
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "bodyFont": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+        "bodyFontSize": "16px",
+        "bodyLineHeight": "25.6px",
+        "header": {
+          "display": "block",
+          "position": "sticky",
+          "backgroundColor": "rgba(13, 14, 15, 0.9)",
+          "color": "rgb(236, 234, 228)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "borderRadius": "0px",
+          "borderBottom": "1px solid rgb(58, 63, 68)",
+          "backdropFilter": "blur(18px) saturate(1.25)"
+        },
+        "headerInnerHeight": "25.6px",
+        "primaryBtn": {
+          "display": "flex",
+          "position": "static",
+          "backgroundColor": "rgb(227, 168, 87)",
+          "color": "rgb(13, 14, 15)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "19.2px",
+          "borderRadius": "2px",
+          "borderBottom": "1px solid rgb(227, 168, 87)",
+          "backdropFilter": "none"
+        },
+        "sectionTitle": {
+          "fontSize": "48px",
+          "fontWeight": "800",
+          "color": "rgb(236, 234, 228)"
+        },
+        "card": {
+          "borderRadius": "2px",
+          "backgroundColor": "rgb(22, 24, 26)",
+          "borderBottom": "1px solid rgb(44, 48, 52)"
+        },
+        "footerBg": "rgb(13, 14, 15)",
+        "addrBg": "rgba(0, 0, 0, 0)",
+        "accentRuleBorder": null,
+        "tocDarkBg": null,
+        "micro": {
+          "fontFamily": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, \"Liberation Mono\", monospace",
+          "fontSize": "12px"
+        }
+      },
+      "sheets": [
+        {
+          "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css",
+          "rules": "blocked:SecurityError"
+        }
+      ],
+      "localSheets": [
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css"
+      ],
+      "stylesheetLinks": [
+        "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+        "../assets/css/design-tokens.css",
+        "../assets/css/site.css",
+        "../assets/css/theme-a.css"
+      ],
+      "localStylesheetLinks": [
+        "../assets/css/design-tokens.css",
+        "../assets/css/site.css",
+        "../assets/css/theme-a.css"
+      ],
+      "scriptSrcs": [
+        "../assets/js/site.js"
+      ],
+      "linksCount": 64,
+      "images": {
+        "total": 5,
+        "loaded": 5,
+        "broken": [],
+        "sample": [
+          {
+            "src": "../assets/img/photo-block.jpg",
+            "cur": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/img/photo-block.jpg",
+            "ok": true,
+            "nw": 1888,
+            "nh": 1248,
+            "loading": "eager"
+          },
+          {
+            "src": "../assets/img/photo-pond.jpg",
+            "cur": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/img/photo-pond.jpg",
+            "ok": true,
+            "nw": 1888,
+            "nh": 1248,
+            "loading": "eager"
+          }
+        ]
+      },
+      "missingLinks": [],
+      "missingAnchors": [],
+      "css": {
+        "bodyBgOk": true,
+        "bodyColorOk": true,
+        "notDefaultWhite": true,
+        "headerSticky": true,
+        "headerBgOk": true,
+        "headerBorderOk": true,
+        "headerLightTextOk": true,
+        "headerBackdropOk": true,
+        "footerDarkOk": true,
+        "mediaRuleNeutralOk": null,
+        "tocDarkOk": null,
+        "primaryBtnAccentOk": true,
+        "sectionTitleStyled": true,
+        "threeCssSheets": true,
+        "stylesheetLinksRelative": true,
+        "scriptRelative": true,
+        "noRootAttrsInDom": true,
+        "imagesLoaded": true,
+        "imagesTotal": 5,
+        "noMissingLinks": true,
+        "noMissingAnchors": true,
+        "noPageHorizontalOverflow": true
+      },
+      "badRoot": [],
+      "networkFailuresLocal": [],
+      "consoleEntries": [],
+      "runtimeExceptions": []
+    },
+    {
+      "label": "about-anchor",
+      "file": "o-zavode/index.html",
+      "via": "direct file://#proizvodstvo",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/o-zavode/index.html#proizvodstvo",
+      "title": "О заводе шунгита в Карелии: история с 1972 года",
+      "h1": "Кондопожский шунгитный завод: история и производство",
+      "computed": {
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "bodyFont": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+        "bodyFontSize": "16px",
+        "bodyLineHeight": "25.6px",
+        "header": {
+          "display": "block",
+          "position": "sticky",
+          "backgroundColor": "rgba(13, 14, 15, 0.9)",
+          "color": "rgb(236, 234, 228)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "borderRadius": "0px",
+          "borderBottom": "1px solid rgb(58, 63, 68)",
+          "backdropFilter": "blur(18px) saturate(1.25)"
+        },
+        "headerInnerHeight": "25.6px",
+        "primaryBtn": {
+          "display": "flex",
+          "position": "static",
+          "backgroundColor": "rgb(227, 168, 87)",
+          "color": "rgb(13, 14, 15)",
+          "fontFamily": "Inter, \"Segoe UI\", Arial, system-ui, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "19.2px",
+          "borderRadius": "2px",
+          "borderBottom": "1px solid rgb(227, 168, 87)",
+          "backdropFilter": "none"
+        },
+        "sectionTitle": {
+          "fontSize": "32px",
+          "fontWeight": "800",
+          "color": "rgb(236, 234, 228)"
+        },
+        "card": null,
+        "footerBg": "rgb(13, 14, 15)",
+        "addrBg": "rgba(0, 0, 0, 0)",
+        "accentRuleBorder": "1px solid rgb(44, 48, 52)",
+        "tocDarkBg": null,
+        "micro": {
+          "fontFamily": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, \"Liberation Mono\", monospace",
+          "fontSize": "12px"
+        }
+      },
+      "sheets": [
+        {
+          "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+          "rules": "blocked:SecurityError"
+        },
+        {
+          "href": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css",
+          "rules": "blocked:SecurityError"
+        }
+      ],
+      "localSheets": [
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/design-tokens.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/site.css",
+        "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/css/theme-a.css"
+      ],
+      "stylesheetLinks": [
+        "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+        "../assets/css/design-tokens.css",
+        "../assets/css/site.css",
+        "../assets/css/theme-a.css"
+      ],
+      "localStylesheetLinks": [
+        "../assets/css/design-tokens.css",
+        "../assets/css/site.css",
+        "../assets/css/theme-a.css"
+      ],
+      "scriptSrcs": [
+        "../assets/js/site.js"
+      ],
+      "linksCount": 64,
+      "images": {
+        "total": 1,
+        "loaded": 1,
+        "broken": [],
+        "sample": [
+          {
+            "src": "../assets/img/photo-plant.jpg",
+            "cur": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/assets/img/photo-plant.jpg",
+            "ok": true,
+            "nw": 2048,
+            "nh": 1152,
+            "loading": "eager"
+          }
+        ]
+      },
+      "missingLinks": [],
+      "missingAnchors": [],
+      "css": {
+        "bodyBgOk": true,
+        "bodyColorOk": true,
+        "notDefaultWhite": true,
+        "headerSticky": true,
+        "headerBgOk": true,
+        "headerBorderOk": true,
+        "headerLightTextOk": true,
+        "headerBackdropOk": true,
+        "footerDarkOk": true,
+        "mediaRuleNeutralOk": true,
+        "tocDarkOk": null,
+        "primaryBtnAccentOk": true,
+        "sectionTitleStyled": true,
+        "threeCssSheets": true,
+        "stylesheetLinksRelative": true,
+        "scriptRelative": true,
+        "noRootAttrsInDom": true,
+        "imagesLoaded": true,
+        "imagesTotal": 1,
+        "noMissingLinks": true,
+        "noMissingAnchors": true,
+        "noPageHorizontalOverflow": true
+      },
+      "badRoot": [],
+      "networkFailuresLocal": [],
+      "consoleEntries": [],
+      "runtimeExceptions": []
+    }
+  ],
+  "navigations": [
+    {
+      "label": "click: Главная → Каталог",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/catalog/index.html",
+      "title": "Шунгит камень купить: каталог продукции завода",
+      "h1": "Каталог продукции из шунгита от производителя",
+      "bodyBg": "rgb(13, 14, 15)",
+      "headerPosition": "sticky",
+      "html": 38910
+    },
+    {
+      "label": "click: Каталог → первая категория",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/catalog/shungitovaya-lapsha/index.html",
+      "title": "Шунгитовая лапша купить от производителя — декор из Карелии",
+      "h1": "Шунгитовая лапша: декоративный материал из Карелии",
+      "bodyBg": "rgb(13, 14, 15)",
+      "headerPosition": "sticky",
+      "html": 29506
+    },
+    {
+      "label": "click: Категория → О заводе",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/o-zavode/index.html",
+      "title": "О заводе шунгита в Карелии: история с 1972 года",
+      "h1": "Кондопожский шунгитный завод: история и производство",
+      "bodyBg": "rgb(13, 14, 15)",
+      "headerPosition": "sticky",
+      "html": 19706
+    },
+    {
+      "label": "click: Статья → хлебная крошка «Блог»",
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/blog/index.html",
+      "title": "Блог о шунгите: свойства, применение и выбор камня",
+      "h1": "Полезные статьи о шунгите от производителя",
+      "bodyBg": "rgb(13, 14, 15)",
+      "headerPosition": "sticky",
+      "html": 21156
+    },
+    {
+      "label": "прямое открытие o-zavode/index.html#proizvodstvo",
+      "hash": "#proizvodstvo",
+      "exists": true,
+      "top": 96,
+      "scrollY": 1290,
+      "headerH": 73,
+      "url": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/o-zavode/index.html#proizvodstvo"
+    }
+  ],
+  "network_failures": [],
+  "console_entries": [],
+  "exceptions": [],
+  "checks": {
+    "anchorTarget": {
+      "hash": "#proizvodstvo",
+      "exists": true,
+      "top": 96,
+      "scrollY": 1290,
+      "headerH": 73
+    },
+    "fileMenu": {
+      "opened": {
+        "open": true,
+        "expanded": "true",
+        "ariaLabel": "Закрыть меню",
+        "inBar": true,
+        "focusOnToggle": true,
+        "closeBtnExists": false,
+        "dialogBg": "rgba(13, 14, 15, 0.96)",
+        "dialogBackdrop": "blur(24px) saturate(1.25)",
+        "span1Transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 7)"
+      },
+      "closed": {
+        "open": false,
+        "expanded": "false",
+        "ariaLabel": "Открыть меню",
+        "inHeaderActions": true,
+        "focusOnToggle": true,
+        "htmlOverflow": "",
+        "span1Transform": "none"
+      }
+    },
+    "rootFileUrl": "file:///L:/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%A1%D0%B0%D0%B9%D1%82%20%D1%88%D1%83%D0%BD%D0%B3%D0%B8%D1%82/site%203_0/index.html",
+    "computedDifferFromDefaults": [
+      {
+        "label": "root",
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "headerPosition": "sticky",
+        "sheetCount": 4,
+        "rules": [
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError"
+        ],
+        "imagesLoaded": "6/6",
+        "links": 86
+      },
+      {
+        "label": "catalog (после клика по «Каталог»)",
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "headerPosition": "sticky",
+        "sheetCount": 4,
+        "rules": [
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError"
+        ],
+        "imagesLoaded": "3/3",
+        "links": 77
+      },
+      {
+        "label": "category (после клика по карточке)",
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "headerPosition": "sticky",
+        "sheetCount": 4,
+        "rules": [
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError"
+        ],
+        "imagesLoaded": "0/0",
+        "links": 74
+      },
+      {
+        "label": "about (после клика по «О заводе»)",
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "headerPosition": "sticky",
+        "sheetCount": 4,
+        "rules": [
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError"
+        ],
+        "imagesLoaded": "1/1",
+        "links": 64
+      },
+      {
+        "label": "category-bruschatka (прямое открытие)",
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "headerPosition": "sticky",
+        "sheetCount": 4,
+        "rules": [
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError"
+        ],
+        "imagesLoaded": "0/0",
+        "links": 73
+      },
+      {
+        "label": "article-kachestvo (прямое открытие)",
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "headerPosition": "sticky",
+        "sheetCount": 4,
+        "rules": [
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError"
+        ],
+        "imagesLoaded": "1/1",
+        "links": 69
+      },
+      {
+        "label": "faq (прямое открытие)",
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "headerPosition": "sticky",
+        "sheetCount": 4,
+        "rules": [
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError"
+        ],
+        "imagesLoaded": "0/0",
+        "links": 61
+      },
+      {
+        "label": "kontakty (прямое открытие)",
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "headerPosition": "sticky",
+        "sheetCount": 4,
+        "rules": [
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError"
+        ],
+        "imagesLoaded": "0/0",
+        "links": 68
+      },
+      {
+        "label": "404 (прямое открытие)",
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "headerPosition": "sticky",
+        "sheetCount": 4,
+        "rules": [
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError"
+        ],
+        "imagesLoaded": "0/0",
+        "links": 58
+      },
+      {
+        "label": "blog (после клика по крошке)",
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "headerPosition": "sticky",
+        "sheetCount": 4,
+        "rules": [
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError"
+        ],
+        "imagesLoaded": "5/5",
+        "links": 64
+      },
+      {
+        "label": "about-anchor",
+        "bodyBg": "rgb(13, 14, 15)",
+        "bodyColor": "rgb(236, 234, 228)",
+        "headerPosition": "sticky",
+        "sheetCount": 4,
+        "rules": [
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError",
+          "blocked:SecurityError"
+        ],
+        "imagesLoaded": "1/1",
+        "links": 64
+      }
+    ]
+  },
+  "summary": {
+    "pages_checked": 11,
+    "css_or_link_failures": {},
+    "local_network_failures": 0,
+    "runtime_exceptions": 0,
+    "local_console_errors": 0,
+    "non_error_console_entries": 0,
+    "external_fonts_blocked": 0,
+    "files_all_opened": [
+      "root",
+      "catalog (после клика по «Каталог»)",
+      "category (после клика по карточке)",
+      "about (после клика по «О заводе»)",
+      "category-bruschatka (прямое открытие)",
+      "article-kachestvo (прямое открытие)",
+      "faq (прямое открытие)",
+      "kontakty (прямое открытие)",
+      "404 (прямое открытие)",
+      "blog (после клика по крошке)",
+      "about-anchor"
+    ]
+  }
+}

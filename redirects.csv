@@ -1,0 +1,20 @@
+from_path,to_path,code,reason
+/catalog/kroshka-shungit/,/catalog/kroshka-shungita/,301,"Старый слаг крошки из sitemap текущего сайта (сейчас 200, self-canonical /catalog/kroshka-shungit/); в новой структуре — /catalog/kroshka-shungita/."
+/catalog/kroshka-shungit,/catalog/kroshka-shungita/,301,"Вариант без завершающего слэша (сейчас 301 → /catalog/kroshka-shungit/); переводим сразу на новый URL, чтобы не было цепочки."
+/slanecz-shungita/,/catalog/slanecz-shungita/,301,"Старый корневой алиас из внутренних ссылок (сейчас 301 → /catalog/slanecz-shungita/); целевой URL не меняется, закрепляем прямым 301."
+/catalog/kamni-dlya-otchistki-kolodczev/,/catalog/kamni-dlya-kolodczev/,301,Старый длинный слаг из внутренних ссылок (сейчас 301 → /catalog/kamni-dlya-kolodczev/); закрепляем прямым 301.
+/shop/,/catalog/,301,"Старый архив магазина WooCommerce из sitemap/меню (сейчас 200, закрыт в robots старого сайта); в новой структуре каталог — /catalog/."
+/product-category/misc/,/catalog/,301,Старый архив рубрики товаров (сейчас 200); в новой структуре — /catalog/.
+/cart/,/shungit-kupit/,301,"Служебная корзина WooCommerce (сейчас 200, закрыта в robots старого сайта); в статической сборке корзины нет — ведём в коммерческий хаб."
+/checkout/,/shungit-kupit/,301,Служебное оформление заказа (сейчас 302 → /cart/); в статической сборке отсутствует — ведём в коммерческий хаб.
+/my-account/,/shungit-kupit/,301,"Служебный личный кабинет WooCommerce (сейчас 200, закрыт в robots старого сайта); в статической сборке отсутствует — ведём в коммерческий хаб."
+/sitemap_index.xml,/sitemap.xml,301,Старый индекс sitemap (сейчас 302 → /sitemap.xml); в новой сборке один файл /sitemap.xml в корне.
+/karelia-karier/,/dobycha-shungita-v-karelii/,301,"Из keys.xlsx (№7, №8), на текущем сайте 17.12.2026 — 404. Новая страница о добыче шунгита в Карелии."
+/katalog/,/catalog/,301,"Из keys.xlsx (№37, №38, №39), на текущем сайте — 404. Новый каталог — /catalog/; запрос «крошка шунгит» отдельно ведёт на /catalog/kroshka-shungita/."
+/sertifikaty/,/dokumenty-i-sertifikaty/,301,"Из keys.xlsx (№30, №31, №32, №33), на текущем сайте — 404. Новая страница документов и сертификатов; инструкция по качеству — статья /blog/kak-proverit-kachestvo-shungita/."
+/landshaft-opt/,/shungit-optom/,301,"Из keys.xlsx (7 запросов кластера «Ландшафт (опт)»), на текущем сайте — 404. Старая оптовая страница по ландшафту; ближайший B2B-хаб — /shungit-optom/. Товарные запросы распределены по /catalog/shungitovaya-bruschatka/, /catalog/plitka-iz-shungita/, /catalog/slanecz-shungita/."
+/spb-roznica/,/shungit-kupit/spb/,301,"Из keys.xlsx (№9, №10), на текущем сайте — 404. Новая гео-страница Санкт-Петербурга."
+/karelia-roznica/,/shungit-kupit/kareliya/,301,"Из keys.xlsx (№23, №24, №25, №26), на текущем сайте — 404. Новая гео-страница Карелии."
+/moskva-opt/,/shungit-kupit/moskva/,301,"Из keys.xlsx (№27, №28, №29), на текущем сайте — 404. Старая московская оптовая страница; ближайшая гео-страница — /shungit-kupit/moskva/; федеральный опт — /shungit-optom/."
+/proizvodstvo/,/shungit-ot-proizvoditelya/,301,"Из keys.xlsx (№1–№6), на текущем сайте — 404. Старый коммерческий кластер «Производство»; новый посадочный лист — /shungit-ot-proizvoditelya/; раздел о производстве — /o-zavode/#proizvodstvo."
+/voda/,/catalog/shungit-dlya-vody/,301,"Из keys.xlsx (№11–№15), на текущем сайте — 404. Новая категория «Шунгит для воды»; запросы про колодцы и аквариум — на /catalog/kamni-dlya-kolodczev/ и /catalog/kamni-dlya-akvariuma/."

@@ -1,0 +1,290 @@
+/* ==========================================================================
+   «Шунгит» · site 3_0 · тема A «Глубина карьера» — дизайн-токены (v1.0, 24.12.2026)
+   Тёмная схема по умолчанию. Совместим с legacy-классами site 2_0: сохранены
+   все имена переменных, новые — для слоя theme-a.css / нового генератора.
+   Подключать вместо assets/css/design-tokens.css; затем site.css, затем theme-a.css.
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* ---------------------------- 1. Цвет: поверхности ---------------------------- */
+  --color-bg: #0D0E0F;                 /* база/уголь; он же фон шапки и футера */
+  --color-canvas: #0D0E0F;             /* новый алиас базы */
+  --color-bg-subtle: #111315;          /* низкие полосы/секции */
+  --color-surface-low: #111315;        /* новый: секции-полосы, поля, карточки 2-го уровня */
+  --color-surface: #16181A;            /* карточки, панели, форма, футерные плитки */
+  --color-surface-high: #1E2124;       /* новый: hover-подложки, raised-карточки */
+  --color-surface-raised: #0D0E0F;     /* legacy-поля ввода: входная поверхность = база */
+  --color-surface-inverse: #16181A;    /* legacy-«тёмные» плитки → обычная карточка A */
+  --color-surface-inverse-hover: #1E2124;
+  --color-surface-inverse-active: #0D0E0F;
+  --color-surface-deep: #0D0E0F;       /* глубокий графит, фон медиа, футер */
+  --color-surface-disabled: #14171A;
+  --color-surface-overlay: rgba(13, 14, 15, 0.72);
+
+  /* Стекло (шапка, меню, фолбэк — непрозрачная база выше) */
+  --color-surface-glass: rgba(13, 14, 15, 0.90);
+  --color-surface-glass-strong: rgba(13, 14, 15, 0.96);
+  --glass-blur: 18px;
+  --glass-blur-strong: 24px;
+  --glass-saturate: 125%;
+  --glass-backdrop: rgba(13, 14, 15, 0.72);
+
+  /* ---------------------------- 2. Цвет: текст и ink ---------------------------- */
+  --color-text: #ECEAE4;               /* основной светлый текст */
+  --color-ink: #0D0E0F;                /* чёрный ink для текста на accent/светлом, графики */
+  --color-text-secondary: #C9CDD1;     /* новый: лиды, навигация, подзаголовки */
+  --color-text-muted: #A3A8AD;         /* вторичный текст, описания */
+  --color-text-tertiary: #7D838A;      /* новый: mono-подписи только на bg/low/surface (не на surface-high) */
+  --color-text-placeholder: #7D838A;   /* плейсхолдеры полей на #0D0E0F (5.05:1) */
+  --color-text-on-dark: #ECEAE4;
+  --color-text-on-dark-muted: #A3A8AD;
+  --color-text-on-accent: #0D0E0F;
+  --color-text-on-accent-muted: #33281A; /* допустимо для крупных подписей на accent; для мелких — ink */
+  --color-text-disabled: #6B7178;
+  --color-text-inverse: #0D0E0F;
+
+  /* ---------------------------- 3. Цвет: линии ---------------------------- */
+  --color-border: #2C3034;             /* 1px-линии, рамки карточек и таблиц */
+  --color-border-hairline: #1E2124;    /* новый: внутренние разделители */
+  --color-border-strong: #3A3F44;      /* legacy-имя; в A — вторая линия */
+  --color-border-control: #6B7178;     /* рамки полей/чекбоксов: ≥3:1 к фону */
+  --color-border-control-hover: #8B9198;
+  --color-border-inverse: #2C3034;
+  --color-border-disabled: #24282C;
+  --color-border-accent: rgba(227, 168, 87, 0.55);
+  --color-border-focus: #E3A857;
+
+  /* ---------------------------- 4. Цвет: акцент ---------------------------- */
+  --color-accent: #E3A857;             /* основной янтарь A */
+  --color-accent-hover: #F0BB73;
+  --color-accent-active: #C69048;
+  --color-accent-strong: #E3A857;      /* на тёмном = accent (на светлом в A не используется) */
+  --color-accent-soft: #1E1A14;        /* тёмная янтарная подложка (не для ink-текста) */
+  --color-cream: #ECEAE4;              /* светлая кнопка retail / светлый акцент */
+  --color-cream-hover: #FFFFFF;
+  --color-on-light: #0D0E0F;
+  --color-focus: #E3A857;              /* фокус-ринг: янтарь */
+  --color-focus-inverse: #E3A857;
+
+  /* ---------------------------- 5. Ссылки ---------------------------- */
+  --color-link: var(--color-accent);
+  --color-link-hover: var(--color-accent-hover);
+  --color-link-decoration: var(--color-accent);
+  --color-link-decoration-inverse: var(--color-accent);
+
+  /* ---------------------------- 6. Статусы (AA на тёмном) ---------------------------- */
+  --color-status-success: #8FD5A8;
+  --color-status-success-bg: #12251B;
+  --color-status-warning: #F0C674;
+  --color-status-warning-bg: #2A2117;
+  --color-status-danger: #F0948C;
+  --color-status-danger-bg: #2A1718;
+  --color-status-info: #93C5FD;
+  --color-status-info-bg: #14232F;
+
+  /* ---------------------------- 7. Медиа ---------------------------- */
+  --color-media-base: #0D0E0F;
+  --color-media-tag: #E3A857;
+  --color-media-tag-bg: rgba(13, 14, 15, 0.85);
+  --media-gradient: linear-gradient(155deg, #16181A 0%, #111315 48%, #0D0E0F 100%);
+  --media-scrim: linear-gradient(180deg, rgba(13, 14, 15, 0) 0%, rgba(13, 14, 15, 0.92) 100%);
+  --media-logo-opacity: 0;              /* логотип-заглушка в медиа больше не показывается */
+
+  /* ---------------------------- 8. Типографика ---------------------------- */
+  --font-display: "Montserrat", "Segoe UI", "Arial", system-ui, sans-serif; /* заголовки */
+  --font-heading: var(--font-display);
+  --font-sans: "Inter", "Segoe UI", "Arial", system-ui, sans-serif;         /* текст, интерфейс */
+  --font-body: var(--font-sans);
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --font-text: var(--font-sans);        /* legacy-алиас */
+
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+  --fw-black: 900;
+
+  /* Мобильная шкала (≤767): 40 / 30 / 24 / 18 / 16 / 16 px */
+  --fs-h1: 2.5rem;                       /* 40px: только hero главной */
+  --fs-h1-inner: 2.125rem;               /* 34px: H1 внутренних страниц */
+  --fs-h2: 1.875rem;                     /* 30px: H2 секций */
+  --fs-h3: 1.5rem;                       /* 24px: H2 статьи, крупные подзаголовки */
+  --fs-h4: 1.125rem;                     /* 18px: карточки, H3 статьи */
+  --fs-h5: 1rem;                         /* 16px: плотные заголовки, FAQ */
+  --fs-lead: 1.0625rem;                  /* 17px */
+  --fs-price: 1.5rem;                    /* 24px */
+  --fs-body: 1rem;                       /* 16px */
+  --fs-small: 0.9375rem;                 /* 15px: описания карточек, таблицы */
+  --fs-caption: 0.75rem;                 /* 12px */
+  --fs-micro: 0.75rem;                   /* 12px: mono-подписи */
+  --fs-nav: 0.875rem;                    /* 14px */
+  --fs-wordmark: 0.6875rem;              /* 11px: lockup */
+  --fs-section-index: 0.75rem;           /* 12px */
+
+  --lh-h1: 1.02;
+  --lh-h2: 1.1;
+  --lh-h3: 1.15;
+  --lh-h4: 1.22;
+  --lh-h5: 1.3;
+  --lh-lead: 1.55;
+  --lh-body: 1.6;
+  --lh-prose: 1.65;
+  --lh-small: 1.5;
+  --lh-caption: 1.45;
+  --lh-micro: 1.4;
+  --lh-price: 1.05;
+
+  --track-h1: -0.03em;
+  --track-h2: -0.025em;
+  --track-h3: -0.02em;
+  --track-h4: -0.015em;
+  --track-price: -0.02em;
+  --track-micro: 0.12em;
+  --track-wordmark: 0.03em;
+
+  /* ---------------------------- 9. Пространства ---------------------------- */
+  --space-0-5: 0.25rem;  /* 4 */
+  --space-1: 0.5rem;     /* 8 */
+  --space-1-5: 0.75rem;  /* 12 */
+  --space-2: 1rem;       /* 16 */
+  --space-2-5: 1.25rem;  /* 20 — новый: базовый gap A */
+  --space-3: 1.5rem;     /* 24 */
+  --space-4: 2rem;       /* 32 */
+  --space-5: 3rem;       /* 48 (legacy-фолбэк) */
+  --space-6: 3rem;       /* 48 */
+  --space-8: 4rem;       /* 64 */
+  --space-10: 2.5rem;    /* 40 — новый */
+  --space-12: 6rem;      /* 96 */
+  --space-16: 8rem;      /* 128 */
+
+  /* ---------------------------- 10. Сетка и брейкпоинты ---------------------------- */
+  --bp-tablet: 768px;
+  --bp-desktop: 1200px;
+  --container-max: 82.5rem;             /* 1320px */
+  --measure-prose: 68ch;
+  --measure-lead: 38rem;                /* ≈608px, как hero sub A */
+  --margin-inline: 1.25rem;             /* 20: mobile */
+  --grid-columns: 4;
+  --grid-gutter: 1rem;
+  --grid-row-gap: 1.25rem;
+  --gap-tiles: 1.25rem;                 /* 20 */
+  --header-height: 4rem;                /* 64: mobile */
+  --section-space: 5rem;                /* 80: mobile */
+  --scroll-offset: calc(var(--header-height) + 1.5rem);
+
+  /* ---------------------------- 11. Контролы ---------------------------- */
+  --touch-min: 2.75rem;                 /* 44 */
+  --control-height: 3.5rem;             /* 56: кнопки A */
+  --control-height-compact: 2.75rem;    /* 44 */
+  --field-height: 3.25rem;              /* 52 */
+  --icon-size: 1.25rem;                 /* 20 */
+
+  /* ---------------------------- 12. Радиусы / линии / тени ---------------------------- */
+  --radius-sharp: 0px;
+  --radius-xs: 0px;
+  --radius-sm: 2px;
+  --radius-md: 2px;
+  --radius-pill: 2px;                   /* в A «пилюли» тоже прямоугольные (0–2px) */
+  --radius: var(--radius-sm);
+  --border-width: 1px;
+  --border-width-strong: 2px;           /* не для рамок карточек; legacy-фокус/strong-линия */
+  --border: var(--border-width) solid var(--color-border);
+  --shadow-none: none;
+  --shadow-header: none;                /* A: без теней */
+  --shadow-overlay: none;
+  --shadow-focus: 0 0 0 2px var(--color-accent);
+
+  /* ---------------------------- 13. Движение / слои ---------------------------- */
+  --dur-fast: 180ms;
+  --dur-base: 300ms;
+  --dur-slow: 500ms;
+  --dur-image: 700ms;                   /* новый: hover-масштаб фото */
+  --dur-reveal: 700ms;                  /* новый */
+  --ease-standard: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --reveal-shift: 1.125rem;             /* 18px, как в A */
+  --reveal-delay: 0ms;                 /* новый: локальный stagger */
+  --z-header: 100;
+  --z-overlay: 300;
+}
+
+/* ---------------------------- Планшет 768–1199 ---------------------------- */
+@media (min-width: 768px) {
+  :root {
+    --margin-inline: 2rem;             /* 32 */
+    --grid-columns: 8;
+    --grid-gutter: 1.25rem;
+    --gap-tiles: 1.25rem;
+    --header-height: 4.5rem;           /* 72 */
+    --section-space: 7rem;             /* 112 */
+    --fs-h1: 3.5rem;                   /* 56: длинный H1 сайта, максимум A снижен с 80 до 72 */
+    --fs-h1-inner: 2.75rem;            /* 44 */
+    --fs-h2: 2.25rem;                  /* 36 */
+    --fs-h3: 1.75rem;                  /* 28 */
+    --fs-h4: 1.25rem;                  /* 20 */
+    --fs-h5: 1.125rem;                 /* 18 */
+    --fs-lead: 1.125rem;               /* 18 */
+    --fs-price: 1.75rem;               /* 28 */
+    --fs-wordmark: 0.75rem;            /* 12 */
+  }
+}
+
+/* ---------------------------- Десктоп ≥1200 ---------------------------- */
+@media (min-width: 1200px) {
+  :root {
+    --margin-inline: 2rem;             /* 32: A-контейнер 1320 */
+    --grid-columns: 12;
+    --grid-gutter: 1.25rem;
+    --gap-tiles: 1.25rem;
+    --header-height: 4.5rem;           /* 72 */
+    --section-space: 7rem;             /* 112 */
+    --fs-h1: 4.5rem;                   /* 72: A 80px не применяем — фактический H1 длиннее эталона */
+    --fs-h1-inner: 3.5rem;             /* 56 */
+    --fs-h2: 3rem;                     /* 48 */
+    --fs-h3: 2rem;                     /* 32 */
+    --fs-h4: 1.5rem;                   /* 24 */
+    --fs-h5: 1.125rem;                 /* 18 */
+    --fs-lead: 1.125rem;               /* 18 */
+    --fs-price: 2rem;                  /* 32 */
+    --fs-wordmark: 0.75rem;            /* 12 */
+  }
+}
+
+/* ---------------------------- Базовые утилиты ---------------------------- */
+html { scroll-padding-top: var(--scroll-offset); }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--margin-inline);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+  column-gap: var(--grid-gutter);
+  row-gap: var(--grid-row-gap);
+}
+/* В A «инверсные» секции не отличаются по цвету: on-dark = обычный тёмный контекст.
+   Утилита сохранена для совместимости и перенастраивает фокус на янтарь. */
+.on-dark { --color-focus: var(--color-accent); --color-link-decoration: var(--color-accent); }
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important; height: 1px !important;
+  padding: 0 !important; margin: -1px !important; overflow: hidden !important;
+  clip: rect(0 0 0 0) !important; white-space: nowrap !important; border: 0 !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
